@@ -166,14 +166,14 @@ The server-side foundation (`RULES_VERSION = '2026-12-30.fl002j8.v1'`) implement
 
 ## Verification Results
 
-The source project reported that all 138 tests passed in Google AI Studio for `rulesVersion: 2026-12-30.fl002j8.v1`. The tests have not been rerun locally in the synchronized target. Other checks below are also source-reported and have not been independently verified in the target:
+GitHub Actions independently verified the synchronized code in [CI run 52897821794](https://github.com/guuree19/Missing-Family-Member-Tracing-Agent/actions/runs/52897821794) for `rulesVersion: 2026-12-30.fl002j8.v1`: all 138 tests passed across 51 suites, lint passed, and the production build passed. The source project also reported 138 passing tests in Google AI Studio. These checks have not been rerun locally in the synchronized target. The separate HTTP observations below are source-reported.
 
 | Check | Command | Result |
 | :--- | :--- | :--- |
 | **Automated Test Suite** | `npm test` | **138 passing tests across 51 suites** (0 failures, 0 skipped) |
 | **Strict TypeScript Check** | `npm run lint` | Passed with 0 errors (`strict`, `noUnusedLocals`, `noUnusedParameters`, `noImplicitReturns`, `noFallthroughCasesInSwitch`) |
 | **Production Build** | `npm run build` | Passed (`dist/` SPA bundle with no source maps or server code + `dist-server/server.js`) |
-| **HTTP Isolation & Health** | `GET /api/health`, `/api/cases`, `/metadata.json`, `/server.ts`, `/.env` | `GET /api/health` returns `200` (`publicCaseEndpointsEnabled: false`, `aiIntegrationEnabled: false`, `storageDriver: "memory"`); restricted paths and unimplemented API routes return `404` |
+| **HTTP Isolation & Health (source-reported)** | `GET /api/health`, `/api/cases`, `/metadata.json`, `/server.ts`, `/.env` | `GET /api/health` returns `200` (`publicCaseEndpointsEnabled: false`, `aiIntegrationEnabled: false`, `storageDriver: "memory"`); restricted paths and unimplemented API routes return `404` |
 
 ---
 
