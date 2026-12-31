@@ -242,8 +242,10 @@ FL-Agent is an independent educational engineering prototype created by **Abdula
 
 ---
 
-## Project Background and Screenshots
+## Project Background
 
 This project was developed as part of the **Kaggle AI Agents Capstone**, under the **Agents for Good** track. Its earlier exploration included Google AI Studio, Gemini, agent design, and deployment workflows; the current prototype does not integrate an AI service.
 
-The repository retains screenshots from earlier demonstrations: [hero section](Hero-section.png), [public portal](pub-portal.png), [operations dashboard](Operation-dashboard.png), [caseworker administration](Authorize-case-worker-admin.png), and [privacy and ethics](Privacy%20%26%20Ethics.png). These images are historical illustrations and may not reflect current functionality.
+Historical screenshots were removed from the current release because they depicted outdated security and operational claims. They remain accessible in existing Git history.
+
+The `majorCapabilities` entry in `metadata.json` retains a legacy Google AI Studio Gemini capability marker. The application does not call Gemini or implement an AI integration. Whether removing this marker affects AI Studio publishing has not been verified; the marker must not be treated as evidence of an active capability.
